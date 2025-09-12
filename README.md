@@ -1,4 +1,4 @@
-# 🚀 Agent SEO
+# Agent SEO
 
 A comprehensive AI Agent-powered SEO analysis tool that provides technical insights, content optimization recommendations, and actionable improvements for websites.
 
